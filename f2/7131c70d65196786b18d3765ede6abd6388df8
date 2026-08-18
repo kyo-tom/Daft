@@ -31,6 +31,7 @@ packages/dtoperator/pyproject.toml
   s_2fa74da6c33770::t_49401e30bb4189 15
   s_781df8f250f2ca::t_17634f0abefe00 22,24
   s_5068275faf4f3d::t_b5740aa974970f 21
+  h_2544db2d1094d6 16-17
 packages/dtoperator/src/dtoperator/functions/image/image_easyocr.py
   s_6c6f91eb674477::t_3065c5b87aa187 1-33,41-172
   s_6c6f91eb674477::t_d78faa7ff1adea 35-36

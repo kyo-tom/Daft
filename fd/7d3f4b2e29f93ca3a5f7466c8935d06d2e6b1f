@@ -1,0 +1,14 @@
+packages/dtoperator/pyproject.toml
+  h_9e8b59a166efb2 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "fd7d3f4b2e29f93ca3a5f7466c8935d06d2e6b1f",
+  "prompts": {},
+  "humans": {
+    "h_9e8b59a166efb2": {
+      "author": "sihuo <sihuo@dtstack.com>"
+    }
+  }
+}

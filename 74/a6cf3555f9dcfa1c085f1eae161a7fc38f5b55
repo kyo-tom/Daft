@@ -1,0 +1,289 @@
+example/iceberg/write_dataset_iceberg.py
+  s_49365d6d098140::t_341831cb369b5c 48
+  h_9e8b59a166efb2 6,24-26,30-40,46
+  s_49365d6d098140::t_36959ccdcecb42 27-29,41-42
+example/iceberg/write_dataset_gravitino.py
+  s_49365d6d098140::t_646ce31ce51887 53,76
+  h_9e8b59a166efb2 31,52
+  s_49365d6d098140::t_f950c86f1adf76 54
+packages/dtoperator_core/pyproject.toml
+  h_9e8b59a166efb2 7
+packages/dtoperator/src/dtoperator/dataset.py
+  s_49365d6d098140::t_beffe099b4769b 31
+  s_49365d6d098140::t_90da0809cb0599 558-586
+  s_49365d6d098140::t_b4bec9c4a8df80 601
+  s_49365d6d098140::t_9289ee3965e93f 296
+  s_49365d6d098140::t_0aa2874a5ef6aa 105-111,454-476
+example/iceberg/write_dataset_ioconfig_gravitino.py
+  h_9e8b59a166efb2 1-92
+example/iceberg/read_dataset_iceberg.py
+  h_9e8b59a166efb2 7-8,14,18-20,22,24-26,31,33,40
+  h_9e8b59a166efb2 16-17
+tests/test_dataset.py
+  s_49365d6d098140::t_dd4b948951f946 354-370,767,770-787
+  s_49365d6d098140::t_335f3fe9d3f36c 712,734-736,768-769,821-823,892-893
+  s_49365d6d098140::t_0932ee2f87c556 304,323-325,400-402
+  s_49365d6d098140::t_4d6c3a2046f24d 371-372
+  s_49365d6d098140::t_77998da3bc2110 788-789
+example/iceberg/read_dataset_ioconfig_iceberg.py
+  h_9e8b59a166efb2 1-47
+example/iceberg/write_dataset_ioconfig_iceberg.py
+  h_9e8b59a166efb2 1-73
+example/iceberg/read_dataset_gravitino.py
+  h_9e8b59a166efb2 12,24
+  s_49365d6d098140::t_72a26ea41ed098 36
+packages/dtoperator/pyproject.toml
+  h_9e8b59a166efb2 7
+  s_6c6f91eb674477::t_3065c5b87aa187 18-20,23,28-29
+  s_13e18a2d86a5ea::t_b3833344650e6f 13-14
+  s_835fd4435a2703::t_17faca5cf52be3 25-27
+  s_2fa74da6c33770::t_49401e30bb4189 15
+  s_781df8f250f2ca::t_17634f0abefe00 22,24
+  s_5068275faf4f3d::t_b5740aa974970f 21
+  h_2544db2d1094d6 16-17
+example/iceberg/read_dataset_ioconfig_gravitino.py
+  h_9e8b59a166efb2 1-50
+docs/README.md
+  s_6c6f91eb674477::t_3065c5b87aa187 63
+  s_835fd4435a2703::t_e31df04a314ee3 68
+  s_13e18a2d86a5ea::t_b3833344650e6f 60
+  s_781df8f250f2ca::t_17634f0abefe00 64
+  s_2fa74da6c33770::t_49401e30bb4189 69
+  s_9fe58164a4b264::t_cd059d6fa57c3f 66
+  s_4187be615ae4c9::t_907f94ac59eda9 61
+  s_286fc786fc5934::t_9dc04bd582060a 65
+  s_5068275faf4f3d::t_81b8db8205f716 67
+Dockerfile
+  s_6c6f91eb674477::t_3065c5b87aa187 37
+  s_13e18a2d86a5ea::t_b3833344650e6f 39
+  s_781df8f250f2ca::t_17634f0abefe00 32,38
+  s_835fd4435a2703::t_17faca5cf52be3 24,63
+  s_5068275faf4f3d::t_7538129aa8599e 31
+packages/dtoperator/src/dtoperator/functions/image/__init__.py
+  s_6c6f91eb674477::t_3065c5b87aa187 6
+  s_13e18a2d86a5ea::t_b3833344650e6f 3,15
+  s_286fc786fc5934::t_9dc04bd582060a 8,20
+  s_4187be615ae4c9::t_185b731188e23f 4
+  s_781df8f250f2ca::t_17634f0abefe00 7,19
+  s_2fa74da6c33770::t_49401e30bb4189 12
+  s_835fd4435a2703::t_17faca5cf52be3 11
+  s_9fe58164a4b264::t_a371614685c6a0 9,14,16-18,21,23-25
+  s_5068275faf4f3d::t_8b163b80a92119 10,22
+packages/dtoperator/src/dtoperator/functions/image/image_easyocr.py
+  s_6c6f91eb674477::t_3065c5b87aa187 1-33,41-172
+  s_6c6f91eb674477::t_d78faa7ff1adea 35-36
+  s_6c6f91eb674477::t_6ab03a0d4d3584 34,37-40
+docs/image/image_easyocr.md
+  s_6c6f91eb674477::t_3065c5b87aa187 1-105
+tests/image/test_image_easyocr.py
+  h_2544db2d1094d6 53-54
+  s_6c6f91eb674477::t_3065c5b87aa187 1-2,4,7-9,11,13-14
+  s_6c6f91eb674477::t_732131b47f2e69 50-52,102
+  s_6c6f91eb674477::t_dca63448cbacd3 3,5-6,10,12,15-17,19-49,55-58,60-64,68-101
+  s_6c6f91eb674477::t_d8ff4446ae44bf 18,59,66
+  s_6c6f91eb674477::t_af3aa93a752190 65,67
+packages/dtoperator/src/dtoperator/functions/image/image_hash.py
+  s_5068275faf4f3d::t_73852a11fd44ba 1-8,10-29,33-66,68-71,76,80,82-234
+  s_5068275faf4f3d::t_b3dda2eb0ce9fc 30-32,73-75,77-79,237-238,240-256,273,279-321
+  s_5068275faf4f3d::t_886bbad50bd8c3 9,72,235-236,239,257-272,274-278
+  s_5068275faf4f3d::t_9b362e98f9f764 67,81
+packages/dtoperator/src/dtoperator/functions/image/image_blackborder_crop.py
+  s_13e18a2d86a5ea::t_b3833344650e6f 1-307,313-375
+  s_13e18a2d86a5ea::t_96f80e878c7f53 308-312
+packages/dtoperator/src/dtoperator/functions/utils/image_utils.py
+  s_835fd4435a2703::t_17faca5cf52be3 6,56-70
+tests/image/test_image_quality_score.py
+  s_835fd4435a2703::t_e31df04a314ee3 1-3,5-17,25-159
+  h_2544db2d1094d6 21,177-178
+  s_835fd4435a2703::t_3ee3bb3cb83de8 4,18-20,22-24,160-169,175,179-180
+  s_835fd4435a2703::t_13c9d9c6004bbb 170-174,176
+docs/image/image_blackborder_crop.md
+  s_13e18a2d86a5ea::t_b3833344650e6f 1-123
+docs/image/image_hash.md
+  s_5068275faf4f3d::t_85f73c06f3ea1e 1-13,16-110
+  s_5068275faf4f3d::t_9da1f44ef45eef 14-15
+docs/image/image_face_blur.md
+  s_781df8f250f2ca::t_17634f0abefe00 1-124
+tests/image/test_image_resample.py
+  s_2fa74da6c33770::t_519a85eb4446eb 5,17-34,131-144,146-173
+  h_2544db2d1094d6 145
+  s_2fa74da6c33770::t_49401e30bb4189 1-4,6-16,35-98,100-130
+  s_2fa74da6c33770::t_6aeed9c57c6e84 99
+tests/image/test_image_compress.py
+  s_4187be615ae4c9::t_63bd7bdaf0c044 5,17,20-22,141-185
+  h_2544db2d1094d6 30-69,71-140
+  s_4187be615ae4c9::t_b0656ff1092bbc 1-4,6-16,18-19,23-29,70,186
+tests/image/test_image_blackborder_crop.py
+  s_13e18a2d86a5ea::t_b3833344650e6f 1-4,6-16,18-19,25-140
+  s_13e18a2d86a5ea::t_0f439359a74d0b 5,17,20-24,141-192
+docs/image/image_compress.md
+  s_4187be615ae4c9::t_7d90dd0d7d1e26 1-120
+packages/dtoperator/src/dtoperator/functions/image/image_face_blur.py
+  s_286fc786fc5934::t_9dc04bd582060a 13
+  s_781df8f250f2ca::t_17634f0abefe00 1-12,14-275
+tests/image/test_image_face_blur.py
+  s_781df8f250f2ca::t_17634f0abefe00 1-4,6-8,11,13-14,16-17,19-20,37-150
+  s_781df8f250f2ca::t_99cb83ffe75902 5,9-10,12,15,18,21-30,35-36,151-194,196-231
+  s_781df8f250f2ca::t_65aa38a349d942 31-34
+  h_2544db2d1094d6 195
+docs/image/image_quality_score.md
+  s_835fd4435a2703::t_e31df04a314ee3 1-102
+docs/image/image_resample.md
+  s_2fa74da6c33770::t_49401e30bb4189 1-118
+tests/image/test_image_face_detect.py
+  h_2544db2d1094d6 47-49,52-70,87-90
+  s_286fc786fc5934::t_9dc04bd582060a 1-4,7-19,31-46
+  s_286fc786fc5934::t_06662a82ba515e 5,26-28
+  s_286fc786fc5934::t_3a57d935367d7f 23-25
+  s_286fc786fc5934::t_56880118f8b75e 6,29-30,50-51,71-86,91-113
+  s_286fc786fc5934::t_56096f8e4709a6 20-22
+packages/dtoperator/src/dtoperator/functions/image/image_quality_score.py
+  s_835fd4435a2703::t_17faca5cf52be3 1-170
+packages/dtoperator/src/dtoperator/functions/image/image_format_convert.py
+  s_9fe58164a4b264::t_cdb88293a8d320 1-199
+docs/image/image_format_convert.md
+  s_9fe58164a4b264::t_19d99d16ef848a 1-116
+packages/dtoperator/src/dtoperator/functions/image/face_detection.py
+  s_286fc786fc5934::t_9dc04bd582060a 1-3,5-63
+  s_286fc786fc5934::t_cc4067fff2d37e 4
+docs/image/image_face_detect.md
+  s_286fc786fc5934::t_9dc04bd582060a 1-105
+tests/image/test_image_format_convert.py
+  s_9fe58164a4b264::t_03593e94d69221 1-4,6-16,18-119
+  s_9fe58164a4b264::t_d429e662bacef6 5,17,120-169
+packages/dtoperator/src/dtoperator/functions/image/image_compress.py
+  s_4187be615ae4c9::t_6e86ad19041fd3 1-8,10-81,85-155,161-223
+  s_4187be615ae4c9::t_1d48c8f778508c 156-160
+  s_4187be615ae4c9::t_058eb847d2252b 83
+  s_4187be615ae4c9::t_50b336f4e0af4d 9,82,84
+tests/image/test_image_hash.py
+  s_5068275faf4f3d::t_fdb21a4711dcbc 1-5,7-18,23,25-37,41,44,79,142,144-145
+  s_5068275faf4f3d::t_44bd6c6ed981cf 6,24,69-71,74,80,103
+  h_2544db2d1094d6 38-40,42-43,45-67,104,119,120-141,143
+  s_5068275faf4f3d::t_82eef119353cf5 19-22
+  s_5068275faf4f3d::t_a4eea45e8f0b12 68,72-73,75-78
+  s_5068275faf4f3d::t_25f81de83ddd86 82-102,105-118
+  s_5068275faf4f3d::t_650b4768ad80c9 81
+packages/dtoperator/src/dtoperator/functions/image/image_resample.py
+  s_2fa74da6c33770::t_87eeb8fb594e42 24-31
+  s_2fa74da6c33770::t_49401e30bb4189 1-23,32-169
+packages/dtoperator/src/dtoperator/functions/image/image_face_detect.py
+  s_286fc786fc5934::t_9dc04bd582060a 1-126
+docs/image/image_crop.md
+  s_5d8a4dad1afc5e::t_bd6922f994f7ee 1-23,30,35-122
+  h_2544db2d1094d6 25,32
+tests/image/test_image_crop.py
+  s_5d8a4dad1afc5e::t_bd6922f994f7ee 1-4,6-16,18-19,23-172
+  h_2544db2d1094d6 191-198,205-211,213,219,224-225,227,229-230
+  s_5d8a4dad1afc5e::t_0e3e42d52ae94a 5,17,20-22,173-190,199-204,212,214-218,220-223,226,228
+packages/dtoperator/src/dtoperator/functions/image/image_crop.py
+  s_5d8a4dad1afc5e::t_bd6922f994f7ee 7,9,23-32,47-63,92-94,101-102,106-107,152-153,163-165,172-173,189-194,197-205,211,217,219-221,223-227,232-233,236-237,246-260,262,264,273,276-280,283,285,288
+packages/dtoperator_core/src/dtoperator_core/udf.py
+  s_6c6f91eb674477::t_9661efb8b8481a 29,35-48
+docs/custom_udf.md
+  s_6c6f91eb674477::t_fec78d86a5400b 48-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "74a6cf3555f9dcfa1c085f1eae161a7fc38f5b55",
+  "prompts": {},
+  "humans": {
+    "h_2544db2d1094d6": {
+      "author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "h_9e8b59a166efb2": {
+      "author": "sihuo <sihuo@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_13e18a2d86a5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ef83f-d116-7fb3-a37f-35627268d25e",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_286fc786fc5934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019efa5d-ce25-7f90-9c0b-bb41cd89d292",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_2fa74da6c33770": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ef352-b13f-7331-bbb3-a8c6398ef657",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_4187be615ae4c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ef7c6-fd97-7d20-8a05-782e16364769",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_49365d6d098140": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fea7d-7eea-7283-9527-f84f90670263",
+        "model": "gpt-5.4"
+      },
+      "human_author": "sihuo <sihuo@dtstack.com>"
+    },
+    "s_5068275faf4f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019efa30-40e3-7a72-a1c3-d4b42c94919a",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_5d8a4dad1afc5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f166d-9b34-71c1-a493-a3afd642093d",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_6c6f91eb674477": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eeded-0ea7-7192-960a-ee3773c4c42b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_781df8f250f2ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019efa52-6b89-7f73-8fd1-a645934384c0",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_835fd4435a2703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ef3aa-4e07-7140-8df1-f404c54e7ec6",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
+    "s_9fe58164a4b264": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ef832-d015-7d92-a8d0-e0a6661da7cd",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  }
+}

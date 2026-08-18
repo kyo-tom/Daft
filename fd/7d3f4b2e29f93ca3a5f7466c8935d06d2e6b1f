@@ -1,5 +1,9 @@
 packages/dtoperator/pyproject.toml
   h_9e8b59a166efb2 12
+Dockerfile
+  h_2544db2d1094d6 26
+packages/dtoperator_core/pyproject.toml
+  h_2544db2d1094d6 7
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -7,6 +11,9 @@ packages/dtoperator/pyproject.toml
   "base_commit_sha": "fd7d3f4b2e29f93ca3a5f7466c8935d06d2e6b1f",
   "prompts": {},
   "humans": {
+    "h_2544db2d1094d6": {
+      "author": "xiaofeng <xiaofeng@dtstack.com>"
+    },
     "h_9e8b59a166efb2": {
       "author": "sihuo <sihuo@dtstack.com>"
     }

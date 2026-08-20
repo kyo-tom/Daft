@@ -1,0 +1,14 @@
+Dockerfile
+  h_2544db2d1094d6 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "dcaa23ff96f8bb52abef4fc1605256a9d7de9844",
+  "prompts": {},
+  "humans": {
+    "h_2544db2d1094d6": {
+      "author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  }
+}

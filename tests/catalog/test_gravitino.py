@@ -408,6 +408,7 @@ class TestGravitinoTable:
         mock_table.table_info.format = "ICEBERG"
         mock_table.table_info.table_type = ""
         mock_table.table_info.storage_location = "s3://bucket/path/to/test_table"
+        mock_table.table_info.properties = {"catalog-backend": "rest", "uri": "http://localhost:8181"}
         mock_table.table_uri = "s3://bucket/path/to/test_table"
         mock_table.io_config = None
         return mock_table
@@ -593,12 +594,36 @@ class TestGravitinoTable:
             assert result is mock_schema
             gravitino_table.read.assert_called_once()
 
-    def test_append_not_implemented(self, gravitino_table):
-        """Test append raises NotImplementedError."""
+    def test_append_writes_iceberg(self, gravitino_table, mock_pyiceberg_table):
+        """Test append delegates to DataFrame.write_iceberg in append mode."""
         mock_df = Mock()
 
-        with pytest.raises(NotImplementedError, match="Writing to Iceberg tables through Gravitino"):
-            gravitino_table.append(mock_df)
+        gravitino_table.append(mock_df)
+
+        mock_pyiceberg_table.refresh.assert_called_once()
+        mock_df.write_iceberg.assert_called_once_with(
+            mock_pyiceberg_table,
+            mode="append",
+            io_config=gravitino_table._inner.io_config,
+            snapshot_properties=None,
+            checkpoint=None,
+        )
+
+    def test_append_forwards_write_options(self, gravitino_table, mock_pyiceberg_table):
+        """Test append forwards snapshot_properties and checkpoint through to write_iceberg."""
+        mock_df = Mock()
+        props = {"my.key": "value"}
+        checkpoint = Mock()
+
+        gravitino_table.append(mock_df, snapshot_properties=props, checkpoint=checkpoint)
+
+        mock_df.write_iceberg.assert_called_once_with(
+            mock_pyiceberg_table,
+            mode="append",
+            io_config=gravitino_table._inner.io_config,
+            snapshot_properties=props,
+            checkpoint=checkpoint,
+        )
 
     def test_append_parquet_not_implemented(self, mock_inner_table):
         """Test append on a Parquet/Hive table raises NotImplementedError."""
@@ -610,12 +635,20 @@ class TestGravitinoTable:
         with pytest.raises(NotImplementedError, match="Writing PARQUET format tables is not yet supported"):
             table.append(mock_df)
 
-    def test_overwrite_not_implemented(self, gravitino_table):
-        """Test overwrite raises NotImplementedError."""
+    def test_overwrite_writes_iceberg(self, gravitino_table, mock_pyiceberg_table):
+        """Test overwrite delegates to DataFrame.write_iceberg in overwrite mode."""
         mock_df = Mock()
 
-        with pytest.raises(NotImplementedError, match="Writing to Iceberg tables through Gravitino"):
-            gravitino_table.overwrite(mock_df)
+        gravitino_table.overwrite(mock_df)
+
+        mock_pyiceberg_table.refresh.assert_called_once()
+        mock_df.write_iceberg.assert_called_once_with(
+            mock_pyiceberg_table,
+            mode="overwrite",
+            io_config=gravitino_table._inner.io_config,
+            snapshot_properties=None,
+            checkpoint=None,
+        )
 
     def test_overwrite_parquet_not_implemented(self, mock_inner_table):
         """Test overwrite on a Parquet/Hive table raises NotImplementedError."""
@@ -626,6 +659,18 @@ class TestGravitinoTable:
 
         with pytest.raises(NotImplementedError, match="Writing PARQUET format tables is not yet supported"):
             table.overwrite(mock_df)
+
+    @pytest.mark.parametrize("method", ["append", "overwrite"])
+    def test_write_hadoop_backend_not_implemented(self, mock_inner_table, mock_pyiceberg_table, method):
+        """Writing is only supported on REST-backed catalogs; Hadoop commits aren't atomic."""
+        mock_inner_table.table_info.properties = {"catalog-backend": "hadoop"}
+        with patch("daft.catalog.__gravitino._catalog._open_iceberg_table", return_value=mock_pyiceberg_table):
+            table = TableWrapper._from_obj(mock_inner_table)
+        mock_df = Mock()
+
+        with pytest.raises(NotImplementedError, match="requires a REST catalog backend"):
+            getattr(table, method)(mock_df)
+        mock_df.write_iceberg.assert_not_called()
 
     def test_read_iceberg_variant_format(self, mock_inner_table):
         """Test reading Iceberg variant formats (e.g., ICEBERG/PARQUET)."""
@@ -717,17 +762,17 @@ class TestGravitinoTable:
         mock_load_catalog.return_value.load_table.assert_called_once_with("schema1.test_table")
 
     def test_append_with_invalid_option(self, gravitino_table):
-        """Test append with invalid option raises error."""
+        """Test append with invalid option raises error before writing anything."""
         mock_df = Mock()
 
-        # First it should validate options before hitting NotImplementedError
-        with pytest.raises((ValueError, NotImplementedError)):
+        with pytest.raises(ValueError, match="Unsupported option"):
             gravitino_table.append(mock_df, invalid_option="value")
+        mock_df.write_iceberg.assert_not_called()
 
     def test_overwrite_with_invalid_option(self, gravitino_table):
-        """Test overwrite with invalid option raises error."""
+        """Test overwrite with invalid option raises error before writing anything."""
         mock_df = Mock()
 
-        # First it should validate options before hitting NotImplementedError
-        with pytest.raises((ValueError, NotImplementedError)):
+        with pytest.raises(ValueError, match="Unsupported option"):
             gravitino_table.overwrite(mock_df, invalid_option="value")
+        mock_df.write_iceberg.assert_not_called()

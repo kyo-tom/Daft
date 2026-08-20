@@ -184,7 +184,7 @@ class GravitinoIcebergTable(GravitinoTable):
 
     _pyiceberg_table: PyIcebergTable
     _read_options: set[str] = {"snapshot_id", "branch", "tag", "ignore_corrupt_files"}
-    _write_options: set[str] = set()
+    _write_options: set[str] = {"snapshot_properties", "checkpoint"}
 
     @classmethod
     def _from_inner(cls, inner: InnerTable) -> GravitinoIcebergTable:
@@ -208,12 +208,32 @@ class GravitinoIcebergTable(GravitinoTable):
         )
 
     def append(self, df: DataFrame, **options: Any) -> None:
-        self._validate_options("Gravitino write", options, self._write_options)
-        raise NotImplementedError("Writing to Iceberg tables through Gravitino is not yet supported")
+        self._write(df, "append", options)
 
     def overwrite(self, df: DataFrame, **options: Any) -> None:
+        self._write(df, "overwrite", options)
+
+    def _write(self, df: DataFrame, mode: Literal["append", "overwrite"], options: dict[str, Any]) -> None:
         self._validate_options("Gravitino write", options, self._write_options)
-        raise NotImplementedError("Writing to Iceberg tables through Gravitino is not yet supported")
+        if not _is_rest_iceberg_table(self._inner.table_info):
+            # Non-REST tables are opened through HadoopCatalog, whose commits depend on atomic
+            # file rename -- which object stores don't provide, so concurrent writers can
+            # silently clobber each other. Reads go through the same path unaffected.
+            raise NotImplementedError(
+                "Writing to Iceberg tables through Gravitino requires a REST catalog backend, "
+                f"but {self._inner.table_info.name!r} resolves to a Hadoop catalog "
+                "(catalog-backend is not 'rest'), where commits are not atomic on object storage."
+            )
+        # `_pyiceberg_table` was loaded once when this wrapper was built; committing against a
+        # stale metadata view fails with CommitFailedException, so re-read it first.
+        self._pyiceberg_table.refresh()
+        df.write_iceberg(
+            self._pyiceberg_table,
+            mode=mode,
+            io_config=self._inner.io_config,
+            snapshot_properties=options.get("snapshot_properties"),
+            checkpoint=options.get("checkpoint"),
+        )
 
 
 class GravitinoParquetTable(GravitinoTable):

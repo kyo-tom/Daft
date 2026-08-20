@@ -1,0 +1,28 @@
+daft/catalog/__gravitino/_catalog.py
+  s_99df7e635985ed::t_12b4d3e76eef3a 297,303-309
+  s_99df7e635985ed::t_c2ac0faeba3c81 310
+tests/catalog/test_gravitino.py
+  s_99df7e635985ed::t_8c369bb0668688 715,720-745
+  s_99df7e635985ed::t_c4457deecb92c5 746
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "654b590bf4af133dbcec73f53ebc431d11c31cf8",
+  "prompts": {},
+  "humans": {
+    "h_5245667995f293": {
+      "author": "kyotom <kyotom@163.com>"
+    }
+  },
+  "sessions": {
+    "s_99df7e635985ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cecf5549-321b-40d4-b602-8e0a02ffa1b3",
+        "model": "claude-opus-5"
+      },
+      "human_author": null
+    }
+  }
+}

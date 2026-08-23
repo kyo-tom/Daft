@@ -353,6 +353,15 @@ def _open_iceberg_table_via_rest(table_info: GravitinoTableInfo, io_config: IOCo
         props["auth"] = {"type": "noop"}
 
     catalog = load_catalog(table_info.catalog, **props)
+
+    # PyIceberg 0.11.1 requests vended storage credentials by default, even for local
+    # filesystems. Gravitino correctly rejects that request when no credential provider is
+    # configured. A file warehouse never needs credential vending, so remove the implicit
+    # request unless the caller explicitly configured the delegation header.
+    delegation_header = "X-Iceberg-Access-Delegation"
+    if urlparse(props.get("warehouse", "")).scheme == "file" and f"header.{delegation_header}" not in props:
+        catalog._session.headers.pop(delegation_header, None)
+
     return catalog.load_table(f"{table_info.schema}.{table_info.name}")
 
 

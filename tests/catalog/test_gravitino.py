@@ -815,6 +815,41 @@ class TestGravitinoTable:
         if "auth" not in configured_auth:
             assert "auth" not in passed
 
+    def test_open_iceberg_table_via_rest_disables_implicit_credential_vending_for_file_warehouse(
+        self, mock_inner_table
+    ):
+        mock_inner_table.table_info.catalog = "catalog1"
+        mock_inner_table.table_info.schema = "schema1"
+        mock_inner_table.table_info.properties = {
+            "catalog-backend": "rest",
+            "uri": "http://localhost:8181",
+            "warehouse": "file:///tmp/warehouse",
+        }
+
+        with patch("pyiceberg.catalog.load_catalog") as mock_load_catalog:
+            mock_load_catalog.return_value._session.headers = {"X-Iceberg-Access-Delegation": "vended-credentials"}
+            _open_iceberg_table_via_rest(mock_inner_table.table_info, None)
+
+        assert "X-Iceberg-Access-Delegation" not in mock_load_catalog.return_value._session.headers
+
+    @pytest.mark.parametrize("warehouse", ["s3://bucket/warehouse", ""])
+    def test_open_iceberg_table_via_rest_keeps_credential_vending_for_non_file_warehouse(
+        self, mock_inner_table, warehouse
+    ):
+        mock_inner_table.table_info.catalog = "catalog1"
+        mock_inner_table.table_info.schema = "schema1"
+        mock_inner_table.table_info.properties = {
+            "catalog-backend": "rest",
+            "uri": "http://localhost:8181",
+            "warehouse": warehouse,
+        }
+
+        with patch("pyiceberg.catalog.load_catalog") as mock_load_catalog:
+            mock_load_catalog.return_value._session.headers = {"X-Iceberg-Access-Delegation": "vended-credentials"}
+            _open_iceberg_table_via_rest(mock_inner_table.table_info, None)
+
+        assert mock_load_catalog.return_value._session.headers["X-Iceberg-Access-Delegation"] == "vended-credentials"
+
     def test_append_with_invalid_option(self, gravitino_table):
         """Test append with invalid option raises error before writing anything."""
         mock_df = Mock()

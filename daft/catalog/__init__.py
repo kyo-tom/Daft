@@ -1045,6 +1045,20 @@ class Table(ABC):
             DataFrame: new DataFrame instance
         """
 
+    def read_changes(
+        self,
+        *,
+        start_snapshot_id: int | None = None,
+        end_snapshot_id: int | None = None,
+        start_timestamp_ms: int | None = None,
+        end_timestamp_ms: int | None = None,
+        compute_updates: bool = False,
+        identifier_columns: list[str] | None = None,
+        net_changes: bool = False,
+    ) -> DataFrame:
+        """Read row-level table changes over ``(start, end]`` when supported by the table format."""
+        raise NotImplementedError(f"Table {type(self).__name__} does not support change reads")
+
     def select(self, *columns: ColumnInputType) -> DataFrame:
         """Creates a new DataFrame from the table applying the provided expressions.
 

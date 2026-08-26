@@ -11,7 +11,7 @@ from daft.catalog.__gravitino._client import GravitinoClient as InnerCatalog
 from daft.catalog.__gravitino._client import GravitinoTable as InnerTable
 from daft.catalog.__gravitino._client import GravitinoTableInfo, GravitinoTableNotFoundError
 from daft.io._parquet import read_parquet
-from daft.io.iceberg._iceberg import read_iceberg
+from daft.io.iceberg._iceberg import read_iceberg, read_iceberg_changes
 
 if TYPE_CHECKING:
     from collections.abc import Callable
@@ -205,6 +205,30 @@ class GravitinoIcebergTable(GravitinoTable):
             tag=options.get("tag"),
             io_config=self._inner.io_config,
             ignore_corrupt_files=ignore_corrupt_files,
+        )
+
+    def read_changes(
+        self,
+        *,
+        start_snapshot_id: int | None = None,
+        end_snapshot_id: int | None = None,
+        start_timestamp_ms: int | None = None,
+        end_timestamp_ms: int | None = None,
+        compute_updates: bool = False,
+        identifier_columns: list[str] | None = None,
+        net_changes: bool = False,
+    ) -> DataFrame:
+        """Read Iceberg row changes over the range ``(start, end]``."""
+        return read_iceberg_changes(
+            table=self._pyiceberg_table,
+            start_snapshot_id=start_snapshot_id,
+            end_snapshot_id=end_snapshot_id,
+            start_timestamp_ms=start_timestamp_ms,
+            end_timestamp_ms=end_timestamp_ms,
+            io_config=self._inner.io_config,
+            compute_updates=compute_updates,
+            identifier_columns=identifier_columns,
+            net_changes=net_changes,
         )
 
     def append(self, df: DataFrame, **options: Any) -> None:

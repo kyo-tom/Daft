@@ -536,6 +536,32 @@ class TestGravitinoTable:
             ignore_corrupt_files=False,
         )
 
+    @patch("daft.catalog.__gravitino._catalog.read_iceberg_changes")
+    def test_read_iceberg_changes(self, mock_read_changes, gravitino_table, mock_pyiceberg_table):
+        """Test forwarding the public Gravitino table CDC API to the Iceberg reader."""
+        mock_df = Mock()
+        mock_read_changes.return_value = mock_df
+
+        result = gravitino_table.read_changes(
+            start_snapshot_id=10,
+            end_snapshot_id=20,
+            compute_updates=True,
+            identifier_columns=["id"],
+        )
+
+        assert result is mock_df
+        mock_read_changes.assert_called_once_with(
+            table=mock_pyiceberg_table,
+            start_snapshot_id=10,
+            end_snapshot_id=20,
+            start_timestamp_ms=None,
+            end_timestamp_ms=None,
+            io_config=gravitino_table._inner.io_config,
+            compute_updates=True,
+            identifier_columns=["id"],
+            net_changes=False,
+        )
+
     def test_read_iceberg_table_pyiceberg_not_installed(self, mock_inner_table):
         """Test that _from_obj raises ImportError when pyiceberg is not installed."""
         with patch(

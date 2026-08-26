@@ -1,0 +1,38 @@
+packages/dtoperator/src/dtoperator/functions/utils/common_utils.py
+  s_add3cfa9db968d::t_caa7abcfa0bf68 22,153,178
+  s_add3cfa9db968d::t_6b07ebccd413a1 67,84,93,118,162,164
+packages/dtoperator/pyproject.toml
+  h_9e8b59a166efb2 7
+tests/audio/test_audio_split_by_timestamps.py
+  s_add3cfa9db968d::t_a345912e7d68f5 51-66
+example/iceberg/read_dataset_gravitino.py
+  h_9e8b59a166efb2 7-8,10-11,23-24,26-28,33-37,39-43,46-69,73-75
+  h_9e8b59a166efb2 9
+packages/dtoperator_core/pyproject.toml
+  h_9e8b59a166efb2 7
+packages/dtoperator/src/dtoperator/functions/audio/audio_asr_qwen3.py
+  s_add3cfa9db968d::t_3d837bf944ae99 1-166
+example/audio/audio_asr_qwen3.py
+  h_9e8b59a166efb2 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1a241fbb5edd45c978eaa6c7b62626dc7b5c45ce",
+  "prompts": {},
+  "humans": {
+    "h_9e8b59a166efb2": {
+      "author": "sihuo <sihuo@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_add3cfa9db968d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ffa5b-368b-7022-bd81-f9496543850b",
+        "model": "gpt-5.4"
+      },
+      "human_author": "sihuo <sihuo@dtstack.com>"
+    }
+  }
+}

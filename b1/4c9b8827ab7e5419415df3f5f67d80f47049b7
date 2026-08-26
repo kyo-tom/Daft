@@ -1,0 +1,34 @@
+tests/catalog/test_gravitino.py
+  s_99df7e635985ed::t_58a26bf3e89d2f 793,796,798,801,804,806
+  s_99df7e635985ed::t_36a77d948c21f4 663-674
+  s_99df7e635985ed::t_8ba9be28fc49a8 597-598,601-626
+  s_99df7e635985ed::t_120389d9119b07 411
+  s_99df7e635985ed::t_9b1ae598369dd8 638-639,642-651
+  s_99df7e635985ed::t_db807fb64c4fde 760,765-790
+  s_99df7e635985ed::t_67abf366d31265 791
+daft/catalog/__gravitino/_catalog.py
+  s_99df7e635985ed::t_e0a342ec670575 211,214-216,227-236
+  s_99df7e635985ed::t_c54f6270448683 187
+  s_99df7e635985ed::t_2dc7b3516c2cd7 218-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "b14c9b8827ab7e5419415df3f5f67d80f47049b7",
+  "prompts": {},
+  "humans": {
+    "h_5245667995f293": {
+      "author": "kyotom <kyotom@163.com>"
+    }
+  },
+  "sessions": {
+    "s_99df7e635985ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cecf5549-321b-40d4-b602-8e0a02ffa1b3",
+        "model": "claude-opus-5"
+      },
+      "human_author": "kyotom <kyotom@163.com>"
+    }
+  }
+}

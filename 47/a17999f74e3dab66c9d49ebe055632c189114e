@@ -1,0 +1,60 @@
+example/iceberg/write_dataset_iceberg.py
+  s_49365d6d098140::t_341831cb369b5c 48
+  h_9e8b59a166efb2 6,24-26,30-40,46
+  s_49365d6d098140::t_36959ccdcecb42 27-29,41-42
+example/iceberg/write_dataset_gravitino.py
+  s_49365d6d098140::t_646ce31ce51887 53,76
+  h_9e8b59a166efb2 31,52
+  s_49365d6d098140::t_f950c86f1adf76 54
+packages/dtoperator_core/pyproject.toml
+  h_9e8b59a166efb2 7
+packages/dtoperator/src/dtoperator/dataset.py
+  s_49365d6d098140::t_beffe099b4769b 31
+  s_49365d6d098140::t_90da0809cb0599 558-586
+  s_49365d6d098140::t_b4bec9c4a8df80 601
+  s_49365d6d098140::t_9289ee3965e93f 296
+  s_49365d6d098140::t_0aa2874a5ef6aa 105-111,454-476
+example/iceberg/write_dataset_ioconfig_gravitino.py
+  h_9e8b59a166efb2 1-92
+example/iceberg/read_dataset_iceberg.py
+  h_9e8b59a166efb2 7-8,14,18-20,22,24-26,31,33,40
+  h_9e8b59a166efb2 16-17
+tests/test_dataset.py
+  s_49365d6d098140::t_dd4b948951f946 354-370,767,770-787
+  s_49365d6d098140::t_335f3fe9d3f36c 712,734-736,768-769,821-823,892-893
+  s_49365d6d098140::t_0932ee2f87c556 304,323-325,400-402
+  s_49365d6d098140::t_4d6c3a2046f24d 371-372
+  s_49365d6d098140::t_77998da3bc2110 788-789
+example/iceberg/read_dataset_ioconfig_iceberg.py
+  h_9e8b59a166efb2 1-47
+example/iceberg/write_dataset_ioconfig_iceberg.py
+  h_9e8b59a166efb2 1-73
+example/iceberg/read_dataset_gravitino.py
+  h_9e8b59a166efb2 12,24
+  s_49365d6d098140::t_72a26ea41ed098 36
+packages/dtoperator/pyproject.toml
+  h_9e8b59a166efb2 7
+example/iceberg/read_dataset_ioconfig_gravitino.py
+  h_9e8b59a166efb2 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "47a17999f74e3dab66c9d49ebe055632c189114e",
+  "prompts": {},
+  "humans": {
+    "h_9e8b59a166efb2": {
+      "author": "sihuo <sihuo@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_49365d6d098140": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fea7d-7eea-7283-9527-f84f90670263",
+        "model": "gpt-5.4"
+      },
+      "human_author": "sihuo <sihuo@dtstack.com>"
+    }
+  }
+}

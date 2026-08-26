@@ -1,0 +1,33 @@
+packages/dtoperator_core/src/dtoperator_core/udf.py
+  s_6c6f91eb674477::t_9661efb8b8481a 29,35-48
+packages/dtoperator/pyproject.toml
+  h_2544db2d1094d6 7,12
+packages/dtoperator_core/pyproject.toml
+  h_2544db2d1094d6 7
+docs/custom_udf.md
+  s_6c6f91eb674477::t_fec78d86a5400b 48-62
+packages/dtoperator/src/dtoperator/functions/image/image_easyocr.py
+  s_6c6f91eb674477::t_d78faa7ff1adea 35-36
+  s_6c6f91eb674477::t_6ab03a0d4d3584 34,37-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "a3dd83975a2321cb8130712777cde0da852a9673",
+  "prompts": {},
+  "humans": {
+    "h_2544db2d1094d6": {
+      "author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_6c6f91eb674477": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eeded-0ea7-7192-960a-ee3773c4c42b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+packages/dtoperator/src/dtoperator/watermark/__init__.py
+  s_d23a6dbb6d618b::t_19ac315745ba8f 1
+packages/dtoperator/src/dtoperator/functions/cdc/__init__.py
+  s_d23a6dbb6d618b::t_b04b4a0a5c1a7b 1-9
+packages/dtoperator/src/dtoperator/__init__.py
+  s_d23a6dbb6d618b::t_16f05c68d8a596 13,42
+packages/dtoperator/src/dtoperator/dataset.py
+  s_d23a6dbb6d618b::t_6ca037cbd03804 30-34,38,104-108,123-138,450-532,563-566
+packages/dtoperator/src/dtoperator/functions/cdc/incremental_insert_filter.py
+  s_d23a6dbb6d618b::t_82aa544600c778 1-57
+packages/dtoperator/src/dtoperator/watermark/watermark_store.py
+  s_d23a6dbb6d618b::t_259ae5f21504c9 1-397
+tests/cdc/test_incremental_insert_filter.py
+  s_d23a6dbb6d618b::t_706fdb60918f26 1-44
+tests/test_dataset.py
+  s_d23a6dbb6d618b::t_2001be00ccbd4d 419-623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "c5cb5a398345333248c7264f360a549e0f6b4b00",
+  "prompts": {},
+  "sessions": {
+    "s_d23a6dbb6d618b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a1e94c9-e1d3-4c0b-9537-2435651802a7",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "kyotom <kyotom@163.com>"
+    }
+  }
+}

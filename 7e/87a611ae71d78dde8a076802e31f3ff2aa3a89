@@ -1,0 +1,29 @@
+daft/catalog/__gravitino/_catalog.py
+  s_33322473b8b6c7::t_a48de7c1040290 14,210-231
+  s_33322473b8b6c7::t_810b11054efcad 232-233
+tests/catalog/test_gravitino.py
+  s_33322473b8b6c7::t_96ce0f3873fe78 540-565
+daft/catalog/__init__.py
+  s_33322473b8b6c7::t_2f61e0996adcaf 1048-1061
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "7e87a611ae71d78dde8a076802e31f3ff2aa3a89",
+  "prompts": {},
+  "humans": {
+    "h_5245667995f293": {
+      "author": "kyotom <kyotom@163.com>"
+    }
+  },
+  "sessions": {
+    "s_33322473b8b6c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a02d35-8bcf-7970-a847-69ed1cf775bc",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kyotom <kyotom@163.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+packages/dtoperator_core/pyproject.toml
+  h_9e8b59a166efb2 7
+packages/dtoperator/pyproject.toml
+  h_9e8b59a166efb2 7
+Dockerfile
+  h_9e8b59a166efb2 59
+packages/dtoperator/src/dtoperator/functions/utils/image_utils.py
+  h_9e8b59a166efb2 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "a063bf8803f16999f3025a8a878e269c92ce03b9",
+  "prompts": {},
+  "humans": {
+    "h_9e8b59a166efb2": {
+      "author": "sihuo <sihuo@dtstack.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+daft/io/iceberg/iceberg_changes_scan.py
+  s_e5e5fb3f2478c4::t_c9b82adbaeeb99 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "17bf54250ec26e1ccd1e3dccf22b5f5a1d47d9cd",
+  "prompts": {},
+  "sessions": {
+    "s_e5e5fb3f2478c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "588fca12-186d-46c2-a8df-a2cf25ee6a49",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "kyotom <kyotom@163.com>"
+    }
+  }
+}

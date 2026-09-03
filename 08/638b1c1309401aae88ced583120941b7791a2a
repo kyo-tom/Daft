@@ -1,0 +1,103 @@
+packages/dtoperator/src/dtoperator/functions/audio/__init__.py
+  s_33322473b8b6c7::t_372ecdaf17e2e0 8-13,22-27
+packages/dtoperator/src/dtoperator/functions/audio/asr_doubao_poller_new.py
+  s_33322473b8b6c7::t_ea7664ed0ad06f 1-24
+packages/dtoperator/src/dtoperator/functions/audio/asr_doubao_submitter_new.py
+  s_33322473b8b6c7::t_f35b6304659a1b 1-28
+packages/dtoperator/src/dtoperator/functions/audio/audio_asr_firered_new.py
+  s_33322473b8b6c7::t_479090ad21e024 1-24
+packages/dtoperator/src/dtoperator/functions/audio/audio_convert_new.py
+  s_33322473b8b6c7::t_789ca2e9ef634a 1-28
+packages/dtoperator/src/dtoperator/functions/audio/audio_denoise_new.py
+  s_33322473b8b6c7::t_712a4227b96555 1-24
+packages/dtoperator/src/dtoperator/functions/audio/audio_split_by_timestamps_new.py
+  s_33322473b8b6c7::t_9c68e8c6ba48dc 1-24
+packages/dtoperator/src/dtoperator/functions/document/__init__.py
+  s_33322473b8b6c7::t_cc70672c15bc01 4-5,10-11
+packages/dtoperator/src/dtoperator/functions/document/pdf_parse_doubao_poller_new.py
+  s_33322473b8b6c7::t_8c69990d72ca51 1-24
+packages/dtoperator/src/dtoperator/functions/document/pdf_parse_doubao_submitter_new.py
+  s_33322473b8b6c7::t_75ac2e7de4f92b 1-37
+packages/dtoperator/src/dtoperator/functions/image/__init__.py
+  s_33322473b8b6c7::t_d6d03eafe0873c 4,6-9
+packages/dtoperator/src/dtoperator/functions/image/image_crop_new.py
+  s_33322473b8b6c7::t_de5ff3f6ec0ca1 1-24
+packages/dtoperator/src/dtoperator/functions/text/__init__.py
+  s_33322473b8b6c7::t_fc20d189534b2c 30-56,86-112
+packages/dtoperator/src/dtoperator/functions/text/alphanumeric_ratio_calculator_new.py
+  s_33322473b8b6c7::t_608e89981ad4e3 1-24
+packages/dtoperator/src/dtoperator/functions/text/bullet_line_ratio_calculator_new.py
+  s_33322473b8b6c7::t_fcc0240f1b2ed0 1-24
+packages/dtoperator/src/dtoperator/functions/text/chinese_text_converter_new.py
+  s_33322473b8b6c7::t_ccb31cb2790bfb 1-24
+packages/dtoperator/src/dtoperator/functions/text/chunk_text_sentence_similarity_new.py
+  s_33322473b8b6c7::t_52f1969cbbaa0c 1-24
+packages/dtoperator/src/dtoperator/functions/text/chunk_text_sentence_splitter_new.py
+  s_33322473b8b6c7::t_b01ab5d6d61337 1-24
+packages/dtoperator/src/dtoperator/functions/text/clean_email_new.py
+  s_33322473b8b6c7::t_724d1b36b82920 1-24
+packages/dtoperator/src/dtoperator/functions/text/clean_html_tag_new.py
+  s_33322473b8b6c7::t_1a2d8a863f0f54 1-24
+packages/dtoperator/src/dtoperator/functions/text/commoncrawl_content_extractor_new.py
+  s_33322473b8b6c7::t_26ffe7889e17b7 1-24
+packages/dtoperator/src/dtoperator/functions/text/content_risk_rec_new.py
+  s_33322473b8b6c7::t_1cabc38e939a58 1-41
+packages/dtoperator/src/dtoperator/functions/text/copyright_cleaner_new.py
+  s_33322473b8b6c7::t_73fa988a42d4d4 1-24
+packages/dtoperator/src/dtoperator/functions/text/en_text_quality_scorer_new.py
+  s_33322473b8b6c7::t_f34954c19dd0f9 1-24
+packages/dtoperator/src/dtoperator/functions/text/language_recognition_new.py
+  s_33322473b8b6c7::t_dafa0130f9def9 1-24
+packages/dtoperator/src/dtoperator/functions/text/maximum_word_length_calculator_new.py
+  s_33322473b8b6c7::t_fb9dba3f4aa14d 1-24
+packages/dtoperator/src/dtoperator/functions/text/md5_calculator_new.py
+  s_33322473b8b6c7::t_40a9a32313b37e 1-24
+packages/dtoperator/src/dtoperator/functions/text/multilingual_text_quality_scorer_new.py
+  s_33322473b8b6c7::t_bcaf608c081d3b 1-24
+packages/dtoperator/src/dtoperator/functions/text/multilingual_text_translate_new.py
+  s_33322473b8b6c7::t_b4a3e898bc42e5 1-24
+packages/dtoperator/src/dtoperator/functions/text/perplexity_calculator_new.py
+  s_33322473b8b6c7::t_4c3283fe9777a5 1-24
+packages/dtoperator/src/dtoperator/functions/text/pre_sign_url_for_s3_new.py
+  s_33322473b8b6c7::t_20afb1bacae2a1 1-24
+packages/dtoperator/src/dtoperator/functions/text/regex_replacement_new.py
+  s_33322473b8b6c7::t_30b7f1c87f8108 1-24
+packages/dtoperator/src/dtoperator/functions/text/remove_links_new.py
+  s_33322473b8b6c7::t_67faa7fdd1151b 1-24
+packages/dtoperator/src/dtoperator/functions/text/repeated_lines_calculator_new.py
+  s_33322473b8b6c7::t_3df1d25fdd8266 1-24
+packages/dtoperator/src/dtoperator/functions/text/special_characters_ratio_calculator_new.py
+  s_33322473b8b6c7::t_923dc1a2f8a53f 1-24
+packages/dtoperator/src/dtoperator/functions/text/text_length_calculator_new.py
+  s_33322473b8b6c7::t_e71bf9add366b7 1-24
+packages/dtoperator/src/dtoperator/functions/text/text_safety_scorer_new.py
+  s_33322473b8b6c7::t_fd52accd6c10cb 1-24
+packages/dtoperator/src/dtoperator/functions/text/url_ratio_calculator_new.py
+  s_33322473b8b6c7::t_4576bad73ed54f 1-24
+packages/dtoperator/src/dtoperator/functions/text/whitespace_normalizer_new.py
+  s_33322473b8b6c7::t_5eb0018f75870f 1-24
+packages/dtoperator/src/dtoperator/functions/text/word_repetition_calculator_new.py
+  s_33322473b8b6c7::t_3737156409bc63 1-24
+packages/dtoperator/src/dtoperator/functions/video/__init__.py
+  s_33322473b8b6c7::t_326541940d2f16 5-6,11-12
+packages/dtoperator/src/dtoperator/functions/video/qwen_vl_video_understanding_new.py
+  s_33322473b8b6c7::t_725ed96c9658df 1-28
+packages/dtoperator/src/dtoperator/functions/video/vlm_video_doubao_new.py
+  s_33322473b8b6c7::t_a94a2fee28dec8 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "08638b1c1309401aae88ced583120941b7791a2a",
+  "prompts": {},
+  "sessions": {
+    "s_33322473b8b6c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a02d35-8bcf-7970-a847-69ed1cf775bc",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kyotom <kyotom@163.com>"
+    }
+  }
+}

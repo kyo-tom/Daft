@@ -1,0 +1,45 @@
+docs/text/multilingual_text_translate.md
+  s_e4ee08014393fd::t_1c8e422fc1ed3b 21-35
+tests/text/test_multilingual_text_translate.py
+  s_e4ee08014393fd::t_d3e7509961e785 3,16-19,203-204,206,217-218,230
+  s_e4ee08014393fd::t_8ff35213eed94f 205
+  s_e4ee08014393fd::t_a445e8ff1d137a 5,7,9-10,13-15,20-45,53-54,56-107,113-150,171-202,207,212-216,219,225-229
+  s_e4ee08014393fd::t_5e58810e0a6a2d 46-52,55
+  s_e4ee08014393fd::t_fe8518756a702f 160,162-165
+  h_2544db2d1094d6 209,220-222,232
+  s_e4ee08014393fd::t_ef36a611d9cf34 151-159,161,166-170,208,210-211,223-224,231
+packages/dtoperator/src/dtoperator/functions/text/multilingual_text_translate.py
+  s_e4ee08014393fd::t_5e58810e0a6a2d 179-183
+  s_e4ee08014393fd::t_fe8518756a702f 151,153-156
+  s_e4ee08014393fd::t_4143685d9a9224 214-217
+  s_e4ee08014393fd::t_ee884211a4e02c 17,22,27,29-33,36,39-51,54-81,84-96,98,100-138,141-144,146-147,149,158-178,185-199,201-207,209-210,212-213,218-228,230-236,238-239,241-242
+  s_e4ee08014393fd::t_ef36a611d9cf34 150,152
+docs/README.md
+  s_e4ee08014393fd::t_ec452a6d1aa7b5 113
+Dockerfile
+  s_e4ee08014393fd::t_216cf2dc27f615 58
+packages/dtoperator/pyproject.toml
+  s_e4ee08014393fd::t_ec452a6d1aa7b5 27-31
+  s_e4ee08014393fd::t_216cf2dc27f615 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "7520d06233399ff6393ec92d942236bd9518da77",
+  "prompts": {},
+  "humans": {
+    "h_2544db2d1094d6": {
+      "author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_e4ee08014393fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060e1-a3dc-7571-bac7-4892f77b5aae",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xiaofeng <xiaofeng@dtstack.com>"
+    }
+  }
+}
